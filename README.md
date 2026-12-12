@@ -17,13 +17,13 @@ Shall any confidential information used later down the road, I will explicitly w
 
 ## Why GitIgnore in Each Folder?
 
-Those are either fetched from [GitHub's Gitignore collections](https://github.com/github/gitignore).
+~~Those are either fetched from [GitHub's Gitignore collections](https://github.com/github/gitignore).~~
 
 ~~However, I might planned to use Jetbrains' IntelliJ IDEA if say I need a much more complex environment.~~ 
 
 ~~But for this time being, Visual Studio Code is good enough with Java Extension Collection is good enough.~~
 
-**Update: Since Session 6, I migrated to IntelliJ IDEA. Previously, I use VSCode with Java Extensions.**
+**Update: Since Session 6, I migrated to IntelliJ IDEA. Previously, I use VSCode with Java Extensions and uses [Gitignore Collections from GitHub](https://github.com/github/gitignore). IJ handles `.gitignore` automatically which is nice.**
 
 P.S. the universal .gitignore is for BINUSMAYA Uploaded ZIPs.
 
